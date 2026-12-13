@@ -1,10 +1,10 @@
 {
-    "versionCode":  13,
-    "versionName":  "0.8.1",
-    "notes":  "Roman Urdu, smoother small window, Files improvements",
+    "versionCode":  14,
+    "versionName":  "0.8.0.2",
+    "notes":  "Videos keep their sound when you leave (small window is now optional), quieter update checks, privacy in the terms",
     "critical":  false,
-    "apk64":  "https://github.com/abrmunda-1/abduls-tools/releases/download/v0.8.1/Abduls-Tools-0.8.1.apk",
-    "apk32":  "https://github.com/abrmunda-1/abduls-tools/releases/download/v0.8.1/Abduls-Tools-0.8.1-old-phones.apk",
-    "size64":  21459835,
-    "size32":  19266885
+    "apk64":  "https://github.com/abrmunda-1/abduls-tools/releases/download/v0.8.0.2/Abduls-Tools-0.8.0.2.apk",
+    "apk32":  "https://github.com/abrmunda-1/abduls-tools/releases/download/v0.8.0.2/Abduls-Tools-0.8.0.2-old-phones.apk",
+    "size64":  21462887,
+    "size32":  19269937
 }
