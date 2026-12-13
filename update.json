@@ -1,1 +1,10 @@
-{"versionCode": 0, "versionName": "", "notes": "", "apk64": "", "apk32": ""}
+{
+    "versionCode":  13,
+    "versionName":  "0.8.1",
+    "notes":  "Roman Urdu, smoother small window, Files improvements",
+    "critical":  false,
+    "apk64":  "https://github.com/abrmunda-1/abduls-tools/releases/download/v0.8.1/Abduls-Tools-0.8.1.apk",
+    "apk32":  "https://github.com/abrmunda-1/abduls-tools/releases/download/v0.8.1/Abduls-Tools-0.8.1-old-phones.apk",
+    "size64":  21459835,
+    "size32":  19266885
+}
