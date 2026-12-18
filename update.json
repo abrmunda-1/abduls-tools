@@ -1,7 +1,7 @@
 {
  "versionCode": 16,
  "versionName": "0.8.0.4",
- "notes": "Important update: new home look and finish sound, smoother lists, and anonymous usage stats (see Privacy in Settings) so we can make the app better.",
+ "notes": "A fresh new home with a starlight look, a new finish sound, smoother scrolling, a nicer welcome screen and lots of small fixes. Also shares anonymous app stats so we can fix crashes faster.",
  "apk64": "https://github.com/abrmunda-1/abduls-tools/releases/download/v16/AbdulsTools-0.8.0.4-64bit.apk",
  "apk32": "https://github.com/abrmunda-1/abduls-tools/releases/download/v16/AbdulsTools-0.8.0.4-32bit.apk",
  "size64": 21559671,
