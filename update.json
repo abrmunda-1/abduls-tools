@@ -1,10 +1,10 @@
 {
-    "versionCode":  14,
-    "versionName":  "0.8.0.2",
-    "notes":  "Videos keep their sound when you leave (small window is now optional), quieter update checks, privacy in the terms",
-    "critical":  false,
-    "apk64":  "https://github.com/abrmunda-1/abduls-tools/releases/download/v0.8.0.2/Abduls-Tools-0.8.0.2.apk",
-    "apk32":  "https://github.com/abrmunda-1/abduls-tools/releases/download/v0.8.0.2/Abduls-Tools-0.8.0.2-old-phones.apk",
-    "size64":  21462887,
-    "size32":  19269937
+ "versionCode": 16,
+ "versionName": "0.8.0.4",
+ "notes": "Important update: new home look and finish sound, smoother lists, and anonymous usage stats (see Privacy in Settings) so we can make the app better.",
+ "apk64": "https://github.com/abrmunda-1/abduls-tools/releases/download/v16/AbdulsTools-0.8.0.4-64bit.apk",
+ "apk32": "https://github.com/abrmunda-1/abduls-tools/releases/download/v16/AbdulsTools-0.8.0.4-32bit.apk",
+ "size64": 21559671,
+ "size32": 19366721,
+ "critical": true
 }
